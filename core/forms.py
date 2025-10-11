@@ -7,11 +7,11 @@ class ContactForm(forms.ModelForm):
       model = Contact
       fields = ('name','surname','email','position','country','message')
       widgets ={
-         'name':forms.TextInput(attrs={'class': 'input_small','placeholder': 'Name'}),
-         'surname': forms.TextInput(attrs={'class': 'input_small','placeholder': 'Surname'}),
-         'email': forms.EmailInput(attrs={'class': 'input_medium','placeholder': 'Email'}),
-         'position':forms.TextInput(attrs={'class': 'input_medium','placeholder': 'Position'}),
-         'company': forms.TextInput(attrs={'class': 'input_medium','placeholder': 'Company'}),
-         'country': forms.TextInput(attrs={'class': 'input_medium','placeholder': 'Contry'}),
-         'message': forms.TextInput(attrs={'class': 'input_large','placeholder': 'Message'}),
+         'name':forms.TextInput(attrs={'class': 'input_small'}),
+         'surname': forms.TextInput(attrs={'class': 'input_small'}),
+         'email': forms.EmailInput(attrs={'class': 'input_medium'}),
+         'position':forms.TextInput(attrs={'class': 'input_medium'}),
+         'company': forms.TextInput(attrs={'class': 'input_medium'}),
+         'country': forms.TextInput(attrs={'class': 'input_medium'}),
+         'message': forms.Textarea(attrs={'class': 'input_large'}),
       }

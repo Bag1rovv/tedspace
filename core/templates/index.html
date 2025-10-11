@@ -18,7 +18,7 @@
 
     <nav style="height: 70px; background-color: rgba(81, 0, 0, 0.574);" class="navbar navbar-expand-lg navbar-light">
       <a href="index.html">
-  <img class="imgnav" style="width: 140px; margin-left: 75px; " src="img/ChatGPT Image Aug 29, 2025, 01_40_51 PM.png">
+  <img class="imgnav" style="width: 140px; margin-left: 75px; " src="{% static "img/ChatGPT Image Aug 29, 2025, 01_40_51 PM.png" %}">
   </a>
   <!-- <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
@@ -143,7 +143,10 @@
 
 <!-- Contact Hissesi -->
 
+<form action="" method="post" enctype="multipart/form-data">
+{% csrf_token %}
 <div class="divg" style="background-color: #e8e4e4; height: 900px; ">
+
       <h3 style="font-weight: bolder; color: rgb(107, 1, 1); margin-left: 110px; padding-top: 70px; font-size: 36px;">Başlamağa hazırsan?</h3>
       <h3 style="font-weight: bolder; color: white; -webkit-text-stroke: 1px rgb(107, 1, 1); margin-left: 110px; padding-top: -20px; font-size: 36px;">Bizimlə əlaqə saxla</h3>
       <p style="font-size: 14px; font-weight: 400; color: rgb(107, 1, 1); margin-left: 110px; margin-top: 10px;">Formu doldur, komandamız ən qısa zamanda geri dönsün</p>
@@ -154,12 +157,16 @@
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 110px; margin-top: 25px;" for="name">Ad <span style="color: #fb454c; font-weight: 1000;">*</span></label>
             <input class="input_small" style="margin-left: 110px;" type="text" id="name" name="name">
-            </div>
+            {{form.name}}
+            {{form.name.errost}}
+          </div>
 
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 60px; margin-top: 25px;" for="soyad">Soyad <span style="color: #fb454c; font-weight: 1000;">*</span></label>
             <input class="input_small" style="margin-left: 60px;" type="text" id="soyad" name="soyad">   
-            </div>
+             {{form.surname}}
+            {{form.surname.errost}}
+          </div>
         </div>
 
         <!-- ------ -->
@@ -170,36 +177,48 @@
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 110px; margin-top: px;" for="elektron poçt">Elektron poçt <span style="color: #fb454c; font-weight: 1000;">*</span></label>
             <input class="input_medium" style="margin-left: 110px;" type="email" id="elektron poçt" name="elektron poçt">   
+             {{form.email}}
+            {{form.email.errost}}
             <p class="input_p">elektron poçtunuzu bütöv daxil edin</p>
             </div>
             
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 110px; margin-top: px;" for="vəzifə">Vəzifə </label>
             <input class="input_medium" style="margin-left: 110px;" type="text" id="vəzifə" name="vəzifə">   
-            </div>
+             {{form.position}}
+            {{form.position.errost}}
+          </div>
 
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 110px; margin-top: 10px;" for="şirkətin adı">Şirkətin adı </label>
             <input class="input_medium" style="margin-left: 110px;" type="text" id="şirkətin adı" name="şirkətin adı">   
-            </div>
+             {{form.company}}
+            {{form.company.errost}}
+          </div>
 
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 110px; margin-top: 10px;" for="ölkə">Ölkə </label>
             <input class="input_medium" style="margin-left: 110px;" type="text" id="ölkə" name="ölkə">   
-            </div>
+             {{form.country}}
+            {{form.country.errost}}
+          </div>
 
             <!-- ------------ -->
             <div style="display: grid;">
             <label class="label" style="font-size: 12px; font-weight: bold; color: rgb(107, 1, 1); margin-left: 110px; margin-top: 10px;" for="mesaj">Mesaj <span style="color: #fb454c; font-weight: 1000;">*</span></label>
             <input class="input_large" style="margin-left: 110px;" type="text" id="mesaj" name="mesaj">  
+             {{form.message}}
+            {{form.message.errost}}
             <p class="input_p">İlk addımı sən at dəvamını biz gətirək</p>
             </div>
 
             <button class="btn" type="submit">Təsdiqlə</button>
             </div>
       </div>
-</div>
 
+    
+</div>
+  </form>
 
 
 

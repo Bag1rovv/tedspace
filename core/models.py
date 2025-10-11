@@ -20,7 +20,7 @@ class Partner(models.Model):
 class Contact(models.Model):
     name =models.CharField(max_length=255)
     surname =models.CharField(max_length=255)
-    email = models.EmailField(null=True, blank=True)
+    email = models.EmailField()
     position = models.CharField(max_length=255, null=True, blank=True)
     company = models.CharField(max_length=255, null=True, blank=True)
     country =models.CharField(max_length=255, null=True, blank=True)

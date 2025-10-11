@@ -108,6 +108,8 @@ body {
   padding-left: 10px;
   font-family: 'Poppins', sans-serif !important;
   background-color: #e8e4e4;
+  margin-left: 110px !important;
+
 }
 
 .input_small:focus {
@@ -148,6 +150,7 @@ body {
   padding-left: 10px;
   font-family: 'Poppins', sans-serif !important;
   background-color: #e8e4e4;
+  margin-left: 110px;
 
 }
 
@@ -168,7 +171,7 @@ body {
   padding-left: 10px;
   font-family: 'Poppins', sans-serif !important;
   background-color: #e8e4e4;
-
+ margin-left: 110px;
 }
 
 .input_large:focus {
